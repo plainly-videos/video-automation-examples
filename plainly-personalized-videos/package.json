@@ -22,7 +22,7 @@
     "class-variance-authority": "0.7.1",
     "cn": "0.4.0",
     "lucide-react": "1.55.0",
-    "papaparse": "5.7.0",
+    "papaparse": "5.7.2",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "shadcn": "4.21.4",
@@ -38,7 +38,7 @@
     "@vitejs/plugin-react": "6.1.2",
     "@vitest/coverage-v8": "5.0.3",
     "typescript": "6.0.3",
-    "vite": "8.3.4",
+    "vite": "8.3.8",
     "vitest": "5.0.3"
   },
   "packageManager": "pnpm@12.11.2"
