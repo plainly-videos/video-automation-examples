@@ -13,3 +13,4 @@ allowBuilds:
 overrides:
   axios: 1.20.0
   effect: 3.22.2
+  mysql2: 3.26.1
